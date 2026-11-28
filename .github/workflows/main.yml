@@ -78,19 +78,18 @@ jobs:
 
     env:
       JOBS_ID: ${{ matrix.config.jobs_id }}
-      REDUCE_EPOCH: ${{ github.event.inputs.REDUCE_EPOCH || 'false' }}
-      REMOVE_RUNNER: ${{ github.event.inputs.REMOVE_RUNNER || 'false' }}
-      BYPASS_LEXERING: ${{ github.event.inputs.BYPASS_LEXERING || 'false' }}
+      REDUCE_EPOCH: ${{ inputs.REDUCE_EPOCH || 'false' }}
+      REMOVE_RUNNER: ${{ inputs.REMOVE_RUNNER || 'false' }}
+      BYPASS_LEXERING: ${{ inputs.BYPASS_LEXERING || 'false' }}
 
     steps:
       - name: 📥 Checkout
         uses: actions/checkout@v6
         with:
           token: ${{ secrets.ACCESS_TOKEN }}
-          ref: ${{ env.JOBS_ID == 2 && 'gh-source' || '' }}
+          ref: ${{ runner.os == 'macOS' && 'gh-source' || '' }}
           submodules: ${{ env.JOBS_ID != 1 && 'recursive' || false }}
           repository: ${{ env.JOBS_ID == 2 && env.TARGET_REPOSITORY || '' }}
-        #if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
           
       - name: ⚙️ Build Maps
         uses: eq19/maps@v8
@@ -130,6 +129,7 @@ jobs:
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
           initiate_pauli_sum: ${{ toJSON(steps.build-parser.outputs) }}
+        if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
 
       - name: 🏃‍♂️ Lexering Runner
         uses: eq19/lexer@v4
@@ -172,8 +172,8 @@ jobs:
           JEKYLL_GITHUB_TOKEN: ${{ secrets.JEKYLL_GITHUB_TOKEN }}
           REPO_SOURCE: ${{ secrets.REPO_SOURCE }}
         run: |
-          [[ "$JOBS_ID" == "1" ]] && BASE="/home" || BASE="/Users"
-          bash "$BASE/runner/work/_actions/eq19/eq19/v2/.github/entrypoint/gcp.sh"
+          [[ "${{ runner.os }}" == "Linux" ]] && DIR="/home" || DIR="/Users"
+          bash "$DIR/runner/work/_actions/eq19/eq19/v2/.github/entrypoint/gcp.sh"
         if: ${{ !(inputs.RUN_MODE == 'MEC30' && inputs.BYPASS_LEXERING == 'true') }}
 
     outputs:
@@ -189,8 +189,8 @@ jobs:
       matrix:
         config: >-
           ${{ fromJSON(
-            (github.event.inputs.RUN_MODE == 'MEC30' &&
-             github.event.inputs.BYPASS_LEXERING == 'true') &&
+            (inputs.RUN_MODE == 'MEC30' &&
+             inputs.BYPASS_LEXERING == 'true') &&
             '[{"os":"windows-latest","jobs_id":4,"display_id":3}]' ||
             '[{"os":"self-hosted","jobs_id":3,"display_id":3},{"os":"windows-latest","jobs_id":4,"display_id":4}]'
           ) }}
@@ -201,8 +201,8 @@ jobs:
     if: >-
       ${{ !cancelled() &&
         (needs.lexering.result == 'success' ||
-         (github.event.inputs.RUN_MODE == 'MEC30' &&
-          github.event.inputs.BYPASS_LEXERING == 'true')
+         (inputs.RUN_MODE == 'MEC30' &&
+          inputs.BYPASS_LEXERING == 'true')
       ) }}
     continue-on-error: ${{ matrix.config.jobs_id == 3 && true || false }}
     name: "parsering (${{ matrix.config.os }}, ${{ matrix.config.display_id }})"
@@ -210,11 +210,11 @@ jobs:
     env:
       JOBS_ID: ${{ matrix.config.jobs_id }}
       WIKI: '${{ vars.TARGET_REPOSITORY }}.wiki'
+      REDUCE_EPOCH: ${{ inputs.REDUCE_EPOCH }}
+      REMOVE_RUNNER: ${{ inputs.REMOVE_RUNNER }}
+      BYPASS_LEXERING: ${{ inputs.BYPASS_LEXERING }}
       IP_ADDRESS: '${{ needs.lexering.outputs.address }}'
-      REDUCE_EPOCH: ${{ github.event.inputs.REDUCE_EPOCH }}
-      REMOVE_RUNNER: ${{ github.event.inputs.REMOVE_RUNNER }}
       PASS: ${{ contains(needs.lexering.result, 'success') }}
-      BYPASS_LEXERING: ${{ github.event.inputs.BYPASS_LEXERING }}
 
     steps:
       - name: 📥 Checkout
