@@ -168,8 +168,8 @@ runs:
         name: freqtrade-data
         path: user_data/data/
 
-    - name: 🐎 Run Freqtrade
-      if: ${{ env.REMOVE_RUNNER == 'false' && github.job == 'lexering' }}
+    - name: 🐎 Run Script
+      if: runner.os == 'Redis'
       shell: bash
       env:
         CONNECTION_URI: ${{ steps.postgres.outputs.connection-uri }}
@@ -180,7 +180,6 @@ runs:
         EXPECTED_SERVER_VERSION: 17
         EXPECTED_SSL: true
       run: |
-        bash user_data/ft_client/test_client/feed.sh $RUN_MODE
         ##cd /home/runner/work/_actions/eq19/eq19/v2/integrations/tensorflow
         ##pip install -e python_projects/* && iree-import-tflite -h && iree-import-tf -h
 
