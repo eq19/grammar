@@ -1,4 +1,4 @@
-{%- if page.content contains "$$" -%}
+{%- if page.content contains "$" or page.content contains "\(" or page.content contains "\[" -%}
     <script>
       window.MathJax = {% if site.mathjax %}{{ site.mathjax | jsonify }}{% else %}{}{% endif %};
     </script>

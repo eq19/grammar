@@ -4,7 +4,7 @@ span: span-17
 title: eQuantum
 baseurl: /grammar
 repository: eq19/grammar
-action: eq19/syntax/actions/runs/27411191103
+action: eq19/syntax/actions/runs/50169150906
 description: An endeavor to discover the Final Theory
 
 debug:
@@ -13,7 +13,7 @@ debug:
   shortcodes: true
 
 lsi: false
-incremental: true
+incremental: false
 highlighter: rouge
 plugins_dir: _plugins
 
@@ -24,13 +24,24 @@ kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
 
+mathjax:
+  tex:
+    inlineMath:
+      - ["$", "$"]
+      - ["\\(", "\\)"]
+    displayMath:
+      - ["$$", "$$"]
+      - ["\\[", "\\]"]
+  svg:
+    fontCache: "global"
+
 readme_index:
   with_frontmatter: true
 
 exclude:
   - LICENSE
   - vendor/
-  - action.yml  
+  - action.yml
   - Dockerfile
 
 plugins:
@@ -38,7 +49,6 @@ plugins:
   - jekyll-avatar
   - jekyll-mentions
   - jekyll-paginate
-  - jekyll-coffeescript
   - jekyll-readme-index
   - jekyll-default-layout
   - jekyll-relative-links
