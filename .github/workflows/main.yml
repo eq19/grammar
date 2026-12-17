@@ -20,7 +20,7 @@ on:
   #push:
   workflow_run:
     types: [completed]
-    workflows: ["pages-build-deployment"]
+    workflows: ["pages-build"]
   repository_dispatch:
     types: [trigger_action, retry_workflow]
   workflow_dispatch:
@@ -71,7 +71,8 @@ jobs:
       matrix:
         config:
           - { os: ubuntu-latest, jobs_id: 1 }
-          - { os: macos-latest, jobs_id: 2 }
+          #- { os: macos-latest, jobs_id: 2 }
+          - { os: macos-15-intel, jobs_id: 2 }
 
     runs-on: ${{ matrix.config.os }}
     continue-on-error: ${{ matrix.config.jobs_id != 1 }}
@@ -95,59 +96,27 @@ jobs:
         uses: eq19/maps@v8
         id: build-parser
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          chat_id: ${{ secrets.MESSAGE_API }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
-          live_token: ${{ secrets.LIVE_TOKEN }}
-          bot_token: ${{ secrets.MONITOR_TOKEN }}
-          logs_token: ${{ secrets.WARNING_TOKEN }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
-          gcp_account: ${{ secrets.GCP_ACCOUNT }}
-          gcp_id_rsa: ${{ secrets.GCP_ID_RSA }}
-          gcp_sa_key: ${{ secrets.GCP_SA_KEY }}
-          jekyll_github_owner: ${{ secrets.JEKYLL_GITHUB_OWNER }}
-          jekyll_github_token: ${{ secrets.JEKYLL_GITHUB_TOKEN }}
-          repo_source: ${{ secrets.REPO_SOURCE }}
 
       - name: 🪂 Feed Mapping
         uses: eq19/feed@v6
         id: feed-mapping
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          chat_id: ${{ secrets.MESSAGE_API }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
-          live_token: ${{ secrets.LIVE_TOKEN }}
-          bot_token: ${{ secrets.MONITOR_TOKEN }}
-          logs_token: ${{ secrets.WARNING_TOKEN }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
-          initiate_pauli_sum: ${{ toJSON(steps.build-parser.outputs) }}
         if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
 
       - name: 🏃‍♂️ Lexering Runner
         uses: eq19/lexer@v4
         id: set-lexering
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          config: ${{ secrets.CONFIG_JSON }}
-          chat_id: ${{ secrets.MESSAGE_API }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
-          bot_token: ${{ secrets.MONITOR_TOKEN }}
-          live_token: ${{ secrets.LIVE_TOKEN }}
-          logs_token: ${{ secrets.WARNING_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           docker_hub_token: ${{ secrets.DOCKER_HUB_TOKEN }}
           docker_hub_password: ${{ secrets.DOCKER_HUB_PASSWORD }}
           initiate_pauli_sum: ${{ toJSON(steps.build-parser.outputs) }}
+          failure_status: ${{ contains(steps.feed-mapping.conclusion, 'failure') }}
         if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
 
       - name: 📋 Generate Outputs
@@ -157,20 +126,20 @@ jobs:
           ACCESS_API: ${{ secrets.ACCESS_API }}
           ACCESS_KEY: ${{ secrets.ACCESS_KEY }}
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-          MESSAGE_API: ${{ secrets.MESSAGE_API  }}
-          LIVE_TOKEN: ${{ secrets.LIVE_TOKEN }}
-          MONITOR_TOKEN: ${{ secrets.MONITOR_TOKEN }}
-          WARNING_TOKEN: ${{ secrets.WARNING_TOKEN }}
-          PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
-          DOCKER_HUB_TOKEN: ${{ secrets.DOCKER_HUB_TOKEN }}
           DOCKER_HUB_PASSWORD: ${{ secrets.DOCKER_HUB_PASSWORD }}
-          GCP_CREDENTIALS: ${{ secrets.GCP_CREDENTIALS }}
+          DOCKER_HUB_TOKEN: ${{ secrets.DOCKER_HUB_TOKEN }}
           GCP_ACCOUNT: ${{ secrets.GCP_ACCOUNT }}
+          GCP_CREDENTIALS: ${{ secrets.GCP_CREDENTIALS }}
           GCP_ID_RSA: ${{ secrets.GCP_ID_RSA }}
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
           JEKYLL_GITHUB_OWNER: ${{ secrets.JEKYLL_GITHUB_OWNER }}
           JEKYLL_GITHUB_TOKEN: ${{ secrets.JEKYLL_GITHUB_TOKEN }}
+          LIVE_TOKEN: ${{ secrets.LIVE_TOKEN }}
+          MESSAGE_API: ${{ secrets.MESSAGE_API }}
+          MONITOR_TOKEN: ${{ secrets.MONITOR_TOKEN }}
+          PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
           REPO_SOURCE: ${{ secrets.REPO_SOURCE }}
+          WARNING_TOKEN: ${{ secrets.WARNING_TOKEN }}
         run: |
           DIR="$(dirname "$(dirname "$GITHUB_WORKSPACE")")"
           bash "$DIR/_actions/eq19/eq19/v2/.github/entrypoint/gcp.sh"
@@ -183,6 +152,7 @@ jobs:
       function: ${{ steps.set-lexering.outputs.function }}
 
   parsering:
+    needs: lexering
     strategy:
       max-parallel: 1
       fail-fast: false
@@ -196,14 +166,8 @@ jobs:
           ) }}
 
     ## ✔️ Completeness status
-    needs: lexering
     runs-on: ${{ matrix.config.os }}
-    if: >-
-      ${{ !cancelled() &&
-        (needs.lexering.result == 'success' ||
-         (inputs.RUN_MODE == 'MEC30' &&
-          inputs.BYPASS_LEXERING == 'true')
-      ) }}
+    if: ${{ always() && needs.lexering.result != 'cancelled' }}
     continue-on-error: ${{ matrix.config.jobs_id == 3 && true || false }}
     name: "parsering (${{ matrix.config.os }}, ${{ matrix.config.display_id }})"
 
@@ -231,15 +195,12 @@ jobs:
         uses: eq19/parser@v2
         id: set-parser
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
           chat_id: ${{ secrets.MESSAGE_API }}
           api_key: ${{ secrets.ACCESS_API }}
           api_secret: ${{ secrets.ACCESS_KEY }}
-          pypi_token: ${{ secrets.PYPI_TOKEN }}
           live_token: ${{ secrets.LIVE_TOKEN }}
           bot_token: ${{ secrets.MONITOR_TOKEN }}
           logs_token: ${{ secrets.WARNING_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ needs.lexering.outputs.function }}
           failure_status: ${{ contains(steps.check-out.conclusion, 'failure') ||
             (env.JOBS_ID == 4 && contains(needs.lexering.result, 'failure')) }}
@@ -249,9 +210,6 @@ jobs:
         uses: eq19/syntax@v2
         id: eval-syntax
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ toJSON(steps.set-parser.outputs) }}
           failure_status: ${{ contains(steps.set-parser.conclusion, 'failure') ||
@@ -260,11 +218,8 @@ jobs:
       - name: ⚧️ Set Grammar Rules
         uses: eq19/grammar@v1
         id: grammar-rules
-        if: always()
+        #if: always()
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ toJSON(steps.eval-syntax.outputs) }}
           failure_status: ${{ contains(steps.eval-syntax.conclusion, 'failure') ||
             (env.JOBS_ID == 4 && contains(needs.lexering.result, 'failure')) }}
-          #manual_force_cancel: gh run cancel 19411342256 --repo eq19/grammar --force
