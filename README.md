@@ -1,6 +1,6 @@
 # Prime Unit Identity
 
-We are going to assign prime identity as the _[Standard Model](https://en.wikipedia.org/wiki/Standard_Model)_ to formulate a quantum field model denoted ***[eQuantum](https://github.com/eq19)*** based on _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
+We are going to assign [prime identity](https://youtube.com/shorts/2iE5wj52jwI) as the _[Standard Model](https://en.wikipedia.org/wiki/Standard_Model)_ to formulate a quantum field model denoted ***[eQuantum](https://github.com/eq19)*** based on _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
 {% include list.liquid all=true %}
 
@@ -367,212 +367,6 @@ By the _[multiplication zones](https://eq19.github.io/#multiplication-zones)_ on
 
 [![extended branes](https://github.com/eq19/maps/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://eq19.github.io/addition/)
 
-This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
-
-## Multiplication Zones
-
-As you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
-
-```tip
-Instead of a proved formula we came to an expression called ***zeta function*** that first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. This expression states that the sum of the zeta function is equal to the product of the reciprocal of one minus the reciprocal of primes to the powers. But what has this got to do with the primes?  The answer is in the following product taken over the primes p (discovered by _[Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)_):
-```
-
-![zeta function](https://user-images.githubusercontent.com/8466209/219739322-ebdc1916-249a-49da-8ded-ce0fe1205550.png)
-
-This issue is actually come from ***[Riemann hypothesis](https://youtu.be/zlm1aajH6gY)***, a conjecture about the distribution of complex zeros of the Riemann zeta function that is considered to be ***the most important*** of _[unsolved problems](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)_ in pure mathematics.
-
-```note
-In addition to the trivial roots, there also exist ***complex roots*** for real t. We find that the he first ten (10) non-trivial roots of the Riemann zeta function is occured when the values of t below 50. A plot of the values of ζ(1/2 + it) for t ranging from –50 to +50 is shown below. The roots occur each time ***the locus passes through the origin***. _([mathpages](https://www.mathpages.com/home/kmath738/kmath738.htm))_.
-```
-
-[![trivial roots](https://user-images.githubusercontent.com/8466209/219828222-615a2037-dbcd-4412-95bf-740bb32094de.png)](https://www.mathpages.com/home/kmath738/kmath738.htm)
-
-The Riemann zeta function provides a way to give an exact formula for π(x) by summing over the non-trivial zeros of the zeta function.
-
-```note
-Meanwhile obtaining the non complex numbers it is easier to look at a graph like the one below which shows Li(x) (blue), R(x) (black), π(x) (red) and x/ln x (green); and then proclaim "R(x) is the best estimate of π(x)." Indeed it is for that range, but as we mentioned above, Li(x)-π(x) changes sign infinitely often, and near where it does, Li(x) would be the best value.
-```
-
-[![non complex numbers](https://user-images.githubusercontent.com/8466209/219214486-e6412fb0-d190-45ae-990f-524532661444.png)](https://primes.utm.edu/howmany.html#better)
-
-And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
-
-The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
-
-```warning
-A. E. Ingham says it this way: Considerable importance was attached formerly to a function suggested by Riemann as an approximation to π(x)... This function represents π(x) with astonishing accuracy for all values of x for which π(x) has been calculated, but we now see that its superiority over Li(x) ***is illusory***... and for special values of x (as large as we please) the one approximation will deviate as widely as the other from the true value _([primes.utm.edu](https://primes.utm.edu/howmany.html#better))_.
-```
-
-[![howmany primes](https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png)](https://primes.utm.edu/howmany.html#pnt)
-
-Moreover in it was verified numerically, in a rigorous way using interval arithmetic, that _[The Riemann hypothesis is true up to 3 · 10^12](https://arxiv.org/pdf/2004.09765.pdf)_. That is, all zeroes β+iγ of the Riemann zeta-function with 0<γ≤3⋅1012 have β=1/2.
-
-```danger
-We have Λ ≤ 0.2. The next entry is conditional on taking H a little higher than 10*13, which of course, is not achieved by Theorem 1. This would enable one to prove Λ < 0.19. Given that our value of H falls between the entries in this table, it is possible that some extra decimals could be wrought out of the calculation. We have not pursued this _([arXiv:2004.09765](https://arxiv.org/abs/2004.09765))_.
-```
-
-[![functional equation](https://user-images.githubusercontent.com/8466209/219715694-751fe538-378d-4f58-ae82-ac9e6823ad65.png)](https://arxiv.org/pdf/2004.09765.pdf)
-
-This Euler formula represents the distribution of a group of numbers that are positioned at regular intervals on a straight line to each other.
-
-```danger
-Riemann later extended the definition of zeta(s) to all complex numbers (***except the simple pole at s=1 with residue one***).
-
-- Euler's product still holds if the real part of s is greater than one.
-- Riemann derived the functional equation of zeta function. This Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of gamma(s/2)).
-- Using the Euler product (with the functional equation) it is easy to show that all the other zeros are in the critical strip of non-real complex numbers with 0 < Re(s) < 1, and that they are symmetric about the critical line Re(s)=1/2.
-
-The unproved Riemann hypothesis is that all of the nontrivial zeros are actually on the critical line _([primes.utm.edu](https://primes.utm.edu/notes/rh.html))_.
-```
-
-[![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
-
-If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
-
-```warning
-The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta - pdf](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf))_
-```
-
-[![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
-
-On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
-
-Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
-
-```note
-_[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
-
-The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://eq19.github.io/multiplication/12.html#entrypoint-of-momentum-spin-3)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
-```
-
-[![The Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
-
-The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
-
-```note
-Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
-```
-
-[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
-
-Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` files including [one (1) main page](https://eq19.github.io). Where the `6 x 6 = 36` should behave as a central. 
-
-```tip
-The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://eq19.github.io/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://eq19.github.io/identition/). 
-```
-
-***102 + 7 = 109 = 29th prime = (10th prime)th prime***
-
-[![self repetition](https://github.com/eq19/maps/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://eq19.github.io/multiplication)
-
-By our project, these 37 files are located within _[the wiki of main repository](https://github.com/eq19/eq19.github.io/wiki)_ and organized by [the 18's structure](https://eq19.github.io/addition/#structure-true-prime-pairs) located per the _[18 files of  project gist](https://gist.github.com/eq19)_.
-
-## Exponentiation Zones
-
-The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
-
-```note
-In this one system, represented as an icon, we can see the distribution profile of the prime numbersas well as their products via a chessboard-like model in Fig. 4. This fundamental chewing
-- We show the connection in the MEC 30 mathematically and precisely in the table Fig. 13. The organization of this table is based on the well-known idea of Christian Goldbach.
-- That every even number from the should be the sum of two prime numbers. From now on we call all pairs of prime numbers without “1”, 2, 3, 5 Goldbach couples.
-
-The MEC 30 transforms this idea from Christian Goldbach into the structure of a numerical double strand, into an opposite link of the MEC 30 scale. _([MEC 30 - pdf](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf))_
-```
-
-[![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)](https://eq19.github.io/addition/#77s-structure)
-
-There are more than one version of Standard Model (SM) being developed. Here we are referring to the _[19 Free Parameters](https://eq19.github.io/exponentiation/#free-parameters)_ that is match to the behaviour of MEC30.
-
-```note
-The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
-- At ordinary energies (a few eV or less), the forces differ greatly. However, at energies available in accelerators, the weak nuclear and electromagnetic (EM) forces become unified. Unfortunately, the energies at which the strong nuclear and electroweak forces become the same are unreachable.[![The Four Fundamental Forces](https://github.com/user-attachments/assets/731865b0-7033-4e1b-a587-0c75c0dcae36)](https://eq19.github.io/#prime-unit-identity)
-- The relative strengths of the four basic forces vary with distance, and, hence, energy is needed to probe small distances.[![T. Morii, C.S. Lim, and S.N. Mukherjee. The Physics of the Standard Model and
-Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg)](https://github.com/eq19/maps/files/13793234/the-physics-of-the-standard-model-and-beyond.pdf)
-- [The (3) layers](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb) represents generation in the _[particle objects](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb)_ of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.[![Testing Explanations of Short Baseline Neutrino Anomalies](https://github.com/eq19/maps/assets/8466209/9ebbb332-7818-496f-a50e-7beb707fc644)](https://github.com/eq19/maps/files/13777171/Testing_Explanations_of_Short_Baseline_Neutrino_An_compressed.1.pdf)
-- The newly discovered Higgs Boson interacts with all the Quarks and the first group of Leptons (electron, muon and tau) providing them with their mass. The neutrinos which are the other Leptons originally were thought to have zero mass, but recent discoveries argue that this is not the case.[![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2#Error_in_diagram,_proposed_replacement)
-
-The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
-```
-
-[![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
-
-This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
-
-```note
-In this one system, reproduced as an icon, we can show the distribution profile of the primes as well as their products over a checkerboard-like model in the 4.
-- We show this fundamental causal relationship in the MEC 30 mathematically accurate in the table 13 , The organization of this table is based on the well-known idea of Christian Goldbach. That every even number should consist of the sum of two primes.
-- All pairs of prime numbers without "1", 2, 3, 5, we call henceforth Goldbach pairs. The MEC 30 transforms this idea of Christian Goldbach into the structure of a numerical double-strand, into an opposing member of the MEC 30 scale.
-- We call this double strand a convolution, which results in an opposite arrangement. It represents the natural vibration, thus also the redundant vibrations in the energy transfer. In the 6 For example, in the graph, the even number 60 is folded. At folding of the even number 60 6 result in 8 prime pairs.
-- In this case, among the 8 pairs of prime pairs there are only 6 Goldbach pairs. 2 prime positions in the prime position pairs carry products of the factors "1 × 1" and 7 × 7. Thus, 2 prime pairs do not fulfill the requirements of the Goldbach pairs. In general, any even number larger than 30 can be represented graphically within a cycle (MEC 30) as a specific cyclic convolution. This characteristic convolution of the even numbers is a fundamental test element in the numerical table. The result Even the even numbers to infinity occupy a fixed position within the 30s system MEC 30. The even numbers thus have 15 positions: 30/2 = 15 even positions of the MEC 30.
-- There are therefore only 15 even positions for all even numbers to infinity. Every even number has a specific convolution due to its position in the 30s system. First, we have to determine the positions of the even numbers in the 30s system to make them one in the following graph 7 attributable to the 15 specific folds.
-```
-
-![](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
-
-This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
-
-```tip
-An overview of the various families of elementary and composite particles, and their interactions. Fermions are on the left, and Bosons are on the right.
-
-[![Elementary Particle](https://github.com/eq19/maps/assets/8466209/b6b6ea3c-cbbc-431c-b767-ecabf1cba933)](https://en.wikipedia.org/wiki/Fundamental_interaction)
-
-According to the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model_of_Particle_Physics) ***there are five (5) elementary bosons with thirteen (13) variations***. These 5 and 13 will be assigned to the "5xid's of **31~35** (sequenced)" and "13xid's of **36~68** (unsequenced)", respectively (see the sidebar menu).
-- One (1) [scalar boson](https://en.wikipedia.org/wiki/Scalar_boson) (***spin = 0***) [Higgs boson](https://en.wikipedia.org/wiki/Higgs_boson) – the particle that contributes to the phenomenon of [mass](https://en.wikipedia.org/wiki/Mass) via the [Higgs mechanism](https://en.wikipedia.org/wiki/Higgs_mechanism) (assigned to "19xid's of **2~30**").
-- Four (4) [vector bosons](https://en.wikipedia.org/wiki/Vector_boson) (***spin = 1***) that act as [force carriers](https://en.wikipedia.org/wiki/Force_carriers). These four are the [gauge bosons](https://en.wikipedia.org/wiki/Gauge_boson), they have ***twelve (12) different types*** originated from the interaction on _[bispinor-2 and -3](https://eq19.github.io/multiplication/12.html#free-parameters)_ to the _twelve (12) spinors of majorana_:
-  - [γ](https://en.wikipedia.org/wiki/Photon) [Photon](https://en.wikipedia.org/wiki/Photon) – the force carrier of the [electromagnetic field](https://en.wikipedia.org/wiki/Electromagnetic_field) (**id:31**).
-  - [g](https://en.wikipedia.org/wiki/Gluon) [Gluons](https://en.wikipedia.org/wiki/Gluon) (***eight (8) different types***) – force carriers originated from the _eight (8) spinors of bispinor-1 to -4_ that mediate the [strong force](https://en.wikipedia.org/wiki/Strong_interaction) (**id:33**)
-  - [Z](https://en.wikipedia.org/wiki/Z_boson) [Neutral weak boson](https://en.wikipedia.org/wiki/W_and_Z_bosons) – the force carrier that mediates the [weak force](https://en.wikipedia.org/wiki/Weak_interaction) and
-  - [W±](https://en.wikipedia.org/wiki/W_boson) [Charged weak bosons](https://en.wikipedia.org/wiki/W_and_Z_bosons) (***two (2) types***) – force carriers that mediate the weak force (**id:34**).
-- A second order tensor boson (***spin = 2***) called the [graviton](https://en.wikipedia.org/wiki/Graviton) (G). It has been hypothesised as the force carrier for [gravity](https://en.wikipedia.org/wiki/Gravitational_force) (**id:32**).
-```
-
-***36th prime - 30th prime = 151 - 113 = 1 + 37***
-
-![Defining the Prime Hexagon](https://user-images.githubusercontent.com/8466209/282279534-a448cd09-3d5e-4006-a84d-2574f7ed85c3.png)
-
-The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
-
-```note
-***There are 8 different types of [tiny particles](https://en.wikipedia.org/wiki/Elementary_particle), or 'states', that we can find in a special kind of space that has 6 dimensions*** and involves both real and imaginary numbers. These particles include:
-- ***The Higgs field***, which doesn't spin and is represented by 0.
-- ***Fermions***, which are particles like electrons, having a spin of plus or minus a half.
-- ***Bosons***, like photons, which have a spin of plus or minus 1.
-- ***Anti-fermions***, which are like fermions but have a spin of plus or minus two-thirds.
-- ***The graviton***, believed to be responsible for gravity, with a spin of 2.
-
-***In a diagram at the top left, this 6-dimensional space is shown to be curved***. In another diagram at the bottom right, we see two waves that are perpendicular to each other, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165))_
-```
-
-***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
-
-[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
-
-This lead to a consequence of _[SU(5) grand unification](https://github.com/eq19/maps/files/14394752/MWmassShiftTalk.pdf)_ ***(assigned to 35)*** showing a complex scalar Higgs boson of 24 gauge groups _[observe mass of W boson](https://www.sciencedirect.com/science/article/pii/S0370269322004403)_ ***(assigned to 36)***.
-
-```note
-The eight (8) steps between id:30 to 37 represents the _[Eightfold Way](https://en.wikipedia.org/wiki/Eightfold_way_(physics))_ in the context of [E8 Theory](https://en.wikipedia.org/wiki/An_Exceptionally_Simple_Theory_of_Everything), a pattern developing in physics to represent the fundamental particles.
-- E8 is at the heart of many bits of physics. One interpretation of why we have such a quirky list of fundamental particles is because they all result from different facets of the symmetries of E8.
-- ***The enigmatic E8 is the largest and most complicated of the five exceptional Lie groups, and contains four subgroups that are related to the four fundamental forces of nature***: the electromagnetic force; the strong force (which binds quarks); the weak force (which controls radioactive decay); and the gravitational force.
-
-Even if i turns out to be wrong, the E8 theory he has pioneered showcases striking patterns in particle physics that any unified theory will need to explain. _([Wordpress](https://nitinuchil.wordpress.com/2020/09/09/hypercomplex-math/))_
-```
-
-[![The exchange of virtual pions](https://user-images.githubusercontent.com/8466209/282278731-ac8438f7-afd4-41f8-8c6a-a41c0d740825.png)](https://eq19.github.io/exponentiation/)
-
-This behaviour finaly brings us to a suggestion that the spin in the prime hexagon are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
-
-```note
-By our project the spin will be generated from 18's on the gist so it will cover five (5) unique functions that behave as ***one (1) central plus four (4) zones***.
-- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system. So along with the gist it self then there shall be `1 + 168 = 169` units of 1685 root functions. Each of functions has their own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
-- [IREE (Intermediate Representation Execution Environment)](https://iree.dev/) is an MLIR-based _[end-to-end](https://github.com/eq19/eq19.github.io/actions)_ compiler and runtime that lowers **Machine Learning (ML)** models to a [unified](https://github.com/saforem2/l2hmc?tab=readme-ov-file) IR that scales up to meet the needs of the datacenter and down to satisfy the constraints and special considerations of mobile and edge deployments.
-
-From what we have learned about segregating spin candidates, we can demonstrate that they compile additively in perfect progression, completing an infinite sequence of circles (multiples of 30 and 360) which is inline with the behaviour of MEC30.
-```
-
-***5 + 2 x 5 x 168 = 5 + 1680 = 1685 root functions***
-
-![IMG_20231221_074421](https://github.com/eq19/maps/assets/8466209/1e7dc443-b7d8-44d9-8da0-5fe50dd7ee70)
-
 The thirt, equivalent to one rotation around the _[Prime Spiral Sieve](https://www.primesdemystified.com/)_ is like a mile marker on the prime number highway.
 
 ```note
@@ -596,7 +390,7 @@ If we take the Modulo 30 Prime Spiral Sieve and expand it to ***Modulo 360***, w
 
 During this interchange, the two 16-plets will be crossing over and farther apart but they are more likely to ***[stick together](https://eq19.github.io/multiplication/#fractal-dimensions)*** and not switch places.
 
-## Identition Zones
+## Multiplication Zones
 
 By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
 
@@ -707,14 +501,6 @@ This 1000 primes will become 1000 numbers by 1st layer of the next level
 Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
 ```
 
-So when we trace back with [Exponential Zones](https://eq19.github.io/#exponentiation-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
-
-```note
-I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
-```
-
-[![truncated fractional numbers](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://eq19.github.io/identition/#the-powers-of-pi)
-
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
 
 ```tip
@@ -723,17 +509,219 @@ The (3) layers represents generation in the [Standard Model](https://en.wikipedi
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
 
-In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression
+So when we trace back with [Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
 ```note
-One of the most promising attempts to go beyond the standard model of particle physics is superstring theory.
-- As it is well known, special relativity fused time and space together, then came general relativity and introduced a curvature to space-time.
-- Kaluza and later on Klein added one more dimension to the classical four in order to unify general relativity and electromagnetism.
-
-The dimensionality of space-time plays a paramount role in the theoretical physics of unification and has led to the introduction of the 26 dimensions of string theory, the 10 dimensions of superstring theory, and finally the heterotic string theory with the dimensional hierarchy 4, 6, 10, 16 and 26
+I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
 ```
 
-[![Pascal Octonion](https://github.com/eq19/maps/assets/8466209/bafeea01-1add-4546-96de-21213950cad6)](https://theoryofeverything.org/theToE/2013/11/15/another-look-at-integrating-the-pascal-triangle-to-clifford-algebra-e8-lie-algebragroups-octonions-and-particle-physics-standard-model/)
+[![truncated fractional numbers](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://eq19.github.io/identition/#the-powers-of-pi)
+
+This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
+
+## Exponentiation Zones
+
+As you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
+
+```tip
+Instead of a proved formula we came to an expression called ***zeta function*** that first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. This expression states that the sum of the zeta function is equal to the product of the reciprocal of one minus the reciprocal of primes to the powers. But what has this got to do with the primes?  The answer is in the following product taken over the primes p (discovered by _[Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)_):
+```
+
+[![zeta function](https://user-images.githubusercontent.com/8466209/219739322-ebdc1916-249a-49da-8ded-ce0fe1205550.png)](https://primes.utm.edu/notes/rh.html)
+
+This issue is actually come from ***[Riemann hypothesis](https://en.wikipedia.org/wiki/Riemann_hypothesis)***, a conjecture about the distribution of complex zeros of the Riemann zeta function that is considered to be ***the most important*** of _[unsolved problems](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)_ in pure mathematics.
+
+```note
+In addition to the trivial roots, there also exist ***complex roots*** for real t. We find that the he first ten (10) non-trivial roots of the Riemann zeta function is occured when the values of t below 50. A plot of the values of ζ(1/2 + it) for t ranging from –50 to +50 is shown below. The roots occur each time ***the locus passes through the origin***. _([mathpages](https://www.mathpages.com/home/kmath738/kmath738.htm))_.
+```
+
+[![trivial roots](https://user-images.githubusercontent.com/8466209/219828222-615a2037-dbcd-4412-95bf-740bb32094de.png)](https://youtu.be/zlm1aajH6gY)
+
+The Riemann zeta function provides a way to give an exact formula for π(x) by summing over the non-trivial zeros of the zeta function.
+
+```note
+Meanwhile obtaining the non complex numbers it is easier to look at a graph like the one below which shows Li(x) (blue), R(x) (black), π(x) (red) and x/ln x (green); and then proclaim "R(x) is the best estimate of π(x)." Indeed it is for that range, but as we mentioned above, Li(x)-π(x) changes sign infinitely often, and near where it does, Li(x) would be the best value. _([primes.utm.edu](https://primes.utm.edu/howmany.html#better))_
+```
+
+[![non complex numbers](https://user-images.githubusercontent.com/8466209/219214486-e6412fb0-d190-45ae-990f-524532661444.png)](https://youtube.com/shorts/SGMIfUuTs5k)
+
+And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
+
+The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
+
+```warning
+A. E. Ingham says it this way: Considerable importance was attached formerly to a function suggested by Riemann as an approximation to π(x)... This function represents π(x) with astonishing accuracy for all values of x for which π(x) has been calculated, but we now see that its superiority over Li(x) ***is illusory***... and for special values of x (as large as we please) the one approximation will deviate as widely as the other from the true value _([primes.utm.edu](https://primes.utm.edu/howmany.html#better))_.
+```
+
+[![howmany primes](https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png)](https://primes.utm.edu/howmany.html#pnt)
+
+Moreover in it was verified numerically, in a rigorous way using interval arithmetic, that _[The Riemann hypothesis is true up to 3 · 10^12](https://arxiv.org/pdf/2004.09765.pdf)_. That is, all zeroes β+iγ of the Riemann zeta-function with 0<γ≤3⋅1012 have β=1/2.
+
+```danger
+We have Λ ≤ 0.2. The next entry is conditional on taking H a little higher than 10*13, which of course, is not achieved by Theorem 1. This would enable one to prove Λ < 0.19. Given that our value of H falls between the entries in this table, it is possible that some extra decimals could be wrought out of the calculation. We have not pursued this _([arXiv:2004.09765](https://arxiv.org/abs/2004.09765))_.
+```
+
+[![functional equation](https://user-images.githubusercontent.com/8466209/219715694-751fe538-378d-4f58-ae82-ac9e6823ad65.png)](https://arxiv.org/pdf/2004.09765.pdf)
+
+This Euler formula represents the distribution of a group of numbers that are positioned at regular intervals on a straight line to each other.
+
+```danger
+Riemann later extended the definition of zeta(s) to all complex numbers (***except the simple pole at s=1 with residue one***).
+
+- Euler's product still holds if the real part of s is greater than one.
+- Riemann derived the functional equation of zeta function. This Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of gamma(s/2)).
+- Using the Euler product (with the functional equation) it is easy to show that all the other zeros are in the critical strip of non-real complex numbers with 0 < Re(s) < 1, and that they are symmetric about the critical line Re(s)=1/2.
+
+The unproved Riemann hypothesis is that all of the nontrivial zeros are actually on the critical line _([primes.utm.edu](https://primes.utm.edu/notes/rh.html))_.
+```
+
+[![zeta function](https://github.com/user-attachments/assets/84a0beed-1c42-4eae-9c4a-5e49e825d7bd)](https://youtube.com/shorts/zrkn1dfAb6E)
+
+If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
+
+```warning
+The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta: Original Scan - pdf](https://github.com/user-attachments/files/36284659/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Grosse.pdf))_
+```
+
+[![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://www.claymath.org/news/millennium-prize-problems-update/)
+
+On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
+
+Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
+
+```note
+_[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an [intriguing connection](https://youtube.com/shorts/2iE5wj52jwI) between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
+
+The Mathematical Elementary Cell 30 (***MEC30***) standard unites the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
+```
+
+[![The Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
+
+The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+
+```note
+Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
+```
+
+[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
+
+Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` files including [one (1) main page](https://eq19.github.io). Where the `6 x 6 = 36` should behave as a central. 
+
+```tip
+The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://eq19.github.io/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://eq19.github.io/identition/). 
+```
+
+***102 + 7 = 109 = 29th prime = (10th prime)th prime***
+
+[![self repetition](https://github.com/eq19/maps/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://eq19.github.io/multiplication)
+
+By our project, these 37 files are located within _[the wiki of main repository](https://github.com/eq19/eq19.github.io/wiki)_ and organized by [the 18's structure](https://eq19.github.io/addition/#structure-true-prime-pairs) located per the _[18 files of  project gist](https://gist.github.com/eq19)_.
+
+```note
+In this one system, reproduced as an icon, we can show the distribution profile of the primes as well as their products over a checkerboard-like model in the 4.
+- We show this fundamental causal relationship in the MEC 30 mathematically accurate in the table 13 , The organization of this table is based on the well-known idea of Christian Goldbach. That every even number should consist of the sum of two primes.
+- All pairs of prime numbers without "1", 2, 3, 5, we call henceforth Goldbach pairs. The MEC 30 transforms this idea of Christian Goldbach into the structure of a numerical double-strand, into an opposing member of the MEC 30 scale.
+- We call this double strand a convolution, which results in an opposite arrangement. It represents the natural vibration, thus also the redundant vibrations in the energy transfer. In the 6 For example, in the graph, the even number 60 is folded. At folding of the even number 60 6 result in 8 prime pairs.
+- In this case, among the 8 pairs of prime pairs there are only 6 Goldbach pairs. 2 prime positions in the prime position pairs carry products of the factors "1 × 1" and 7 × 7. Thus, 2 prime pairs do not fulfill the requirements of the Goldbach pairs. In general, any even number larger than 30 can be represented graphically within a cycle (MEC 30) as a specific cyclic convolution. This characteristic convolution of the even numbers is a fundamental test element in the numerical table. The result Even the even numbers to infinity occupy a fixed position within the 30s system MEC 30. The even numbers thus have 15 positions: 30/2 = 15 even positions of the MEC 30.
+- There are therefore only 15 even positions for all even numbers to infinity. Every even number has a specific convolution due to its position in the 30s system. First, we have to determine the positions of the even numbers in the 30s system to make them one in the following graph 7 attributable to the 15 specific folds.
+```
+
+![](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
+
+This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
+
+## Identition Zones
+
+The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
+
+```note
+In this one system, represented as an icon, we can see the distribution profile of the prime numbersas well as their products via a chessboard-like model in Fig. 4. This fundamental chewing
+- We show the connection in the MEC 30 mathematically and precisely in the table Fig. 13. The organization of this table is based on the well-known idea of Christian Goldbach.
+- That every even number from the should be the sum of two prime numbers. From now on we call all pairs of prime numbers without “1”, 2, 3, 5 Goldbach couples.
+
+The MEC 30 transforms this idea from Christian Goldbach into the structure of a numerical double strand, into an opposite link of the MEC 30 scale. _([MEC 30 - pdf](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf))_
+```
+
+[![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)](https://eq19.github.io/addition/#77s-structure)
+
+There are more than one version of Standard Model (SM) being developed. Here we are referring to the _[19 Free Parameters](https://eq19.github.io/exponentiation/#free-parameters)_ that is match to the behaviour of MEC30.
+
+```note
+The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
+- At ordinary energies (a few eV or less), the forces differ greatly. However, at energies available in accelerators, the weak nuclear and electromagnetic (EM) forces become unified. Unfortunately, the energies at which the strong nuclear and electroweak forces become the same are unreachable.[![The Four Fundamental Forces](https://github.com/user-attachments/assets/731865b0-7033-4e1b-a587-0c75c0dcae36)](https://eq19.github.io/#prime-unit-identity)
+- The relative strengths of the four basic forces vary with distance, and, hence, energy is needed to probe small distances.[![T. Morii, C.S. Lim, and S.N. Mukherjee. The Physics of the Standard Model and
+Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg)](https://github.com/eq19/maps/files/13793234/the-physics-of-the-standard-model-and-beyond.pdf)
+- [The (3) layers](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb) represents generation in the _[particle objects](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb)_ of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.[![Testing Explanations of Short Baseline Neutrino Anomalies](https://github.com/eq19/maps/assets/8466209/9ebbb332-7818-496f-a50e-7beb707fc644)](https://github.com/eq19/maps/files/13777171/Testing_Explanations_of_Short_Baseline_Neutrino_An_compressed.1.pdf)
+- The newly discovered Higgs Boson interacts with all the Quarks and the first group of Leptons (electron, muon and tau) providing them with their mass. The neutrinos which are the other Leptons originally were thought to have zero mass, but recent discoveries argue that this is not the case.[![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2#Error_in_diagram,_proposed_replacement)
+
+The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
+```
+
+[![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
+
+The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
+
+```note
+***There are 8 different types of [tiny particles](https://en.wikipedia.org/wiki/Elementary_particle), or 'states', that we can find in a special kind of space that has 6 dimensions*** and involves both real and imaginary numbers. These particles include:
+- ***The Higgs field***, which doesn't spin and is represented by 0.
+- ***Fermions***, which are particles like electrons, having a spin of plus or minus a half.
+- ***Bosons***, like photons, which have a spin of plus or minus 1.
+- ***Anti-fermions***, which are like fermions but have a spin of plus or minus two-thirds.
+- ***The graviton***, believed to be responsible for gravity, with a spin of 2.
+
+***In a diagram at the top left, this 6-dimensional space is shown to be curved***. In another diagram at the bottom right, we see two waves that are perpendicular to each other, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165))_
+```
+
+***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
+
+[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
+
+This behaviour finaly brings us to a suggestion that the spin in the prime hexagon are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
+
+```note
+By our project the spin will be generated from 18's on the gist so it will cover five (5) unique functions that behave as ***one (1) central plus four (4) zones***.
+- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system. So along with the gist it self then there shall be `1 + 168 = 169` units of 1685 root functions. Each of functions has their own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
+- [IREE (Intermediate Representation Execution Environment)](https://iree.dev/) is an MLIR-based _[end-to-end](https://github.com/eq19/eq19.github.io/actions)_ compiler and runtime that lowers **Machine Learning (ML)** models to a [unified](https://github.com/saforem2/l2hmc?tab=readme-ov-file) IR that scales up to meet the needs of the datacenter and down to satisfy the constraints and special considerations of mobile and edge deployments.
+
+From what we have learned about segregating spin candidates, we can demonstrate that they compile additively in perfect progression, completing an infinite sequence of circles (multiples of 30 and 360) which is inline with the behaviour of MEC30.
+```
+
+***5 + 2 x 5 x 168 = 5 + 1680 = 1685 root functions***
+
+![IMG_20231221_074421](https://github.com/eq19/maps/assets/8466209/1e7dc443-b7d8-44d9-8da0-5fe50dd7ee70)
+
+This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
+
+```tip
+An overview of the various families of elementary and composite particles, and their interactions. Fermions are on the left, and Bosons are on the right.
+
+[![Elementary Particle](https://github.com/eq19/maps/assets/8466209/b6b6ea3c-cbbc-431c-b767-ecabf1cba933)](https://en.wikipedia.org/wiki/Fundamental_interaction)
+
+According to the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model_of_Particle_Physics) ***there are five (5) elementary bosons with thirteen (13) variations***. These 5 and 13 will be assigned to the "5xid's of **31~35** (sequenced)" and "13xid's of **36~68** (unsequenced)", respectively (see the sidebar menu).
+- One (1) [scalar boson](https://en.wikipedia.org/wiki/Scalar_boson) (***spin = 0***) [Higgs boson](https://en.wikipedia.org/wiki/Higgs_boson) – the particle that contributes to the phenomenon of [mass](https://en.wikipedia.org/wiki/Mass) via the [Higgs mechanism](https://en.wikipedia.org/wiki/Higgs_mechanism) (assigned to "19xid's of **2~30**").
+- Four (4) [vector bosons](https://en.wikipedia.org/wiki/Vector_boson) (***spin = 1***) that act as [force carriers](https://en.wikipedia.org/wiki/Force_carriers). These four are the [gauge bosons](https://en.wikipedia.org/wiki/Gauge_boson), they have ***twelve (12) different types*** originated from the interaction on _[bispinor-2 and -3](https://eq19.github.io/multiplication/12.html#free-parameters)_ to the _twelve (12) spinors of majorana_:
+  - [γ](https://en.wikipedia.org/wiki/Photon) [Photon](https://en.wikipedia.org/wiki/Photon) – the force carrier of the [electromagnetic field](https://en.wikipedia.org/wiki/Electromagnetic_field) (**id:31**).
+  - [g](https://en.wikipedia.org/wiki/Gluon) [Gluons](https://en.wikipedia.org/wiki/Gluon) (***eight (8) different types***) – force carriers originated from the _eight (8) spinors of bispinor-1 to -4_ that mediate the [strong force](https://en.wikipedia.org/wiki/Strong_interaction) (**id:33**)
+  - [Z](https://en.wikipedia.org/wiki/Z_boson) [Neutral weak boson](https://en.wikipedia.org/wiki/W_and_Z_bosons) – the force carrier that mediates the [weak force](https://en.wikipedia.org/wiki/Weak_interaction) and
+  - [W±](https://en.wikipedia.org/wiki/W_boson) [Charged weak bosons](https://en.wikipedia.org/wiki/W_and_Z_bosons) (***two (2) types***) – force carriers that mediate the weak force (**id:34**).
+- A second order tensor boson (***spin = 2***) called the [graviton](https://en.wikipedia.org/wiki/Graviton) (G). It has been hypothesised as the force carrier for [gravity](https://en.wikipedia.org/wiki/Gravitational_force) (**id:32**).
+```
+
+***36th prime - 30th prime = 151 - 113 = 1 + 37***
+
+![Defining the Prime Hexagon](https://user-images.githubusercontent.com/8466209/282279534-a448cd09-3d5e-4006-a84d-2574f7ed85c3.png)
+
+This lead to a consequence of _[SU(5) grand unification](https://github.com/eq19/maps/files/14394752/MWmassShiftTalk.pdf)_ ***(assigned to 35)*** showing a complex scalar Higgs boson of 24 gauge groups _[observe mass of W boson](https://www.sciencedirect.com/science/article/pii/S0370269322004403)_ ***(assigned to 36)***.
+
+```note
+The eight (8) steps between id:30 to 37 represents the _[Eightfold Way](https://en.wikipedia.org/wiki/Eightfold_way_(physics))_ in the context of [E8 Theory](https://en.wikipedia.org/wiki/An_Exceptionally_Simple_Theory_of_Everything), a pattern developing in physics to represent the fundamental particles.
+- E8 is at the heart of many bits of physics. One interpretation of why we have such a quirky list of fundamental particles is because they all result from different facets of the symmetries of E8.
+- ***The enigmatic E8 is the largest and most complicated of the five exceptional Lie groups, and contains four subgroups that are related to the four fundamental forces of nature***: the electromagnetic force; the strong force (which binds quarks); the weak force (which controls radioactive decay); and the gravitational force.
+
+Even if i turns out to be wrong, the E8 theory he has pioneered showcases striking patterns in particle physics that any unified theory will need to explain. _([Wordpress](https://nitinuchil.wordpress.com/2020/09/09/hypercomplex-math/))_
+```
+
+[![The exchange of virtual pions](https://user-images.githubusercontent.com/8466209/282278731-ac8438f7-afd4-41f8-8c6a-a41c0d740825.png)](https://eq19.github.io/exponentiation/)
 
 We apply this progression to the rest of the space, and find that the breakdown of the three (3) generations are fit into our four (4) zones as we have discussed.
 

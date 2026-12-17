@@ -291,14 +291,6 @@ of these matrices interesting _([E8 to H4 folding matrix - pdf](https://github.c
 
 [![geometric identity](https://github.com/eq19/maps/assets/8466209/d87669cf-360a-4b95-ad06-e9977491ebc0)](https://www.researchgate.net/figure/E-8-Dynkin-diagram-with-Cartan-Schlafli-and-Coxeter-matrices_fig3_281557337)
 
-In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression
-
-```note
-One of the most promising attempts to go beyond the standard model of particle physics is superstring theory. As it is well known, special relativity fused time and space together, then came general relativity and introduced a curvature to space-time. Kaluza and later on Klein added one more dimension to the classical four in order to unify general relativity and electromagnetism. The dimensionality of space-time plays a paramount role in the theoretical physics of unification and has led to the introduction of the 26 dimensions of string theory, the 10 dimensions of superstring theory, and finally the heterotic string theory with the dimensional hierarchy 4, 6, 10, 16 and 26
-```
-
-[![Pascal Octonion](https://github.com/eq19/maps/assets/8466209/bafeea01-1add-4546-96de-21213950cad6)](https://theoryofeverything.org/theToE/2013/11/15/another-look-at-integrating-the-pascal-triangle-to-clifford-algebra-e8-lie-algebragroups-octonions-and-particle-physics-standard-model/)
-
 Each of the 6 columns has ***8 bilateral 360 sums***, tor a total of 48 * 360 = 40 * 432. This number 432 plays significant roles on the ***[Interchange Layers](https://eq19.github.io/multiplication/#the-interchange-layers)***.
 
 ```note
@@ -970,6 +962,18 @@ So we need to reformulate Einstein's general relativity in a language closer to 
 The areas of research, which involve about [30 research groups](https://en.wikipedia.org/wiki/Loop_quantum_gravity#cite_note-FOOTNOTERovelli2008-1) worldwide, share the basic physical assumptions and the mathematical description of quantum space.
 
 ## Gauge Coupling
+
+In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression
+
+```note
+One of the most promising attempts to go beyond the standard model of particle physics is superstring theory.
+- As it is well known, special relativity fused time and space together, then came general relativity and introduced a curvature to space-time.
+- Kaluza and later on Klein added one more dimension to the classical four in order to unify general relativity and electromagnetism.
+
+The dimensionality of space-time plays a paramount role in the theoretical physics of unification and has led to the introduction of the 26 dimensions of string theory, the 10 dimensions of superstring theory, and finally the heterotic string theory with the dimensional hierarchy 4, 6, 10, 16 and 26
+```
+
+[![Pascal Octonion](https://github.com/eq19/maps/assets/8466209/bafeea01-1add-4546-96de-21213950cad6)](https://theoryofeverything.org/theToE/2013/11/15/another-look-at-integrating-the-pascal-triangle-to-clifford-algebra-e8-lie-algebragroups-octonions-and-particle-physics-standard-model/)
 
 ```note
 [Leptons](https://en.wikipedia.org/wiki/Lepton) do not interact via the [strong interaction](https://en.wikipedia.org/wiki/Strong_interaction).
