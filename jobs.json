@@ -2,20 +2,120 @@
   "total_count": 2,
   "jobs": [
     {
-      "id": 154712247193,
+      "id": 154728641894,
       "run_id": 50169150906,
       "workflow_name": "COmpendium of RElations: MEC30",
       "head_branch": "v2",
       "run_url": "https://api.github.com/repos/eq19/syntax/actions/runs/50169150906",
-      "run_attempt": 1,
-      "node_id": "CR_kwDOJwzdM88AAAAkBZGLmQ",
+      "run_attempt": 2,
+      "node_id": "CR_kwDOJwzdM88AAAAkBou1Zg",
       "head_sha": "15586919a73250b228f94a94b9e07e720173ed98",
-      "url": "https://api.github.com/repos/eq19/syntax/actions/jobs/154712247193",
-      "html_url": "https://github.com/eq19/syntax/actions/runs/50169150906/job/154712247193",
+      "url": "https://api.github.com/repos/eq19/syntax/actions/jobs/154728641894",
+      "html_url": "https://github.com/eq19/syntax/actions/runs/50169150906/job/154728641894",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T22:32:35Z",
+      "started_at": "2026-12-17T22:32:43Z",
+      "completed_at": "2026-12-17T22:33:26Z",
+      "name": "lexering (ubuntu-latest, 1)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-17T22:32:44Z",
+          "completed_at": "2026-12-17T22:33:04Z"
+        },
+        {
+          "name": "📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-17T22:33:04Z",
+          "completed_at": "2026-12-17T22:33:06Z"
+        },
+        {
+          "name": "⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-17T22:33:06Z",
+          "completed_at": "2026-12-17T22:33:24Z"
+        },
+        {
+          "name": "🪂 Feed Mapping",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-17T22:33:24Z",
+          "completed_at": "2026-12-17T22:33:24Z"
+        },
+        {
+          "name": "🏃‍♂️ Lexering Runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-17T22:33:24Z",
+          "completed_at": "2026-12-17T22:33:24Z"
+        },
+        {
+          "name": "📋 Generate Outputs",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-17T22:33:24Z",
+          "completed_at": "2026-12-17T22:33:24Z"
+        },
+        {
+          "name": "Post ⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-17T22:33:24Z",
+          "completed_at": "2026-12-17T22:33:24Z"
+        },
+        {
+          "name": "Post 📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-17T22:33:24Z",
+          "completed_at": "2026-12-17T22:33:24Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-17T22:33:25Z",
+          "completed_at": "2026-12-17T22:33:25Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/eq19/syntax/check-runs/154728641894",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000055167,
+      "runner_name": "GitHub Actions 1000055167",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 154728642443,
+      "run_id": 50169150906,
+      "workflow_name": "COmpendium of RElations: MEC30",
+      "head_branch": "v2",
+      "run_url": "https://api.github.com/repos/eq19/syntax/actions/runs/50169150906",
+      "run_attempt": 2,
+      "node_id": "CR_kwDOJwzdM88AAAAkBou3iw",
+      "head_sha": "15586919a73250b228f94a94b9e07e720173ed98",
+      "url": "https://api.github.com/repos/eq19/syntax/actions/jobs/154728642443",
+      "html_url": "https://github.com/eq19/syntax/actions/runs/50169150906/job/154728642443",
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-17T22:06:52Z",
-      "started_at": "2026-12-17T22:07:43Z",
+      "created_at": "2026-12-17T22:32:35Z",
+      "started_at": "2026-12-17T22:33:31Z",
       "completed_at": null,
       "name": "lexering (macos-15-intel, 2)",
       "steps": [
@@ -24,23 +124,23 @@
           "status": "completed",
           "conclusion": "success",
           "number": 1,
-          "started_at": "2026-12-17T22:07:44Z",
-          "completed_at": "2026-12-17T22:08:17Z"
+          "started_at": "2026-12-17T22:33:32Z",
+          "completed_at": "2026-12-17T22:34:39Z"
         },
         {
           "name": "📥 Checkout",
           "status": "completed",
           "conclusion": "success",
           "number": 2,
-          "started_at": "2026-12-17T22:08:17Z",
-          "completed_at": "2026-12-17T22:08:22Z"
+          "started_at": "2026-12-17T22:34:39Z",
+          "completed_at": "2026-12-17T22:34:49Z"
         },
         {
           "name": "⚙️ Build Maps",
           "status": "in_progress",
           "conclusion": null,
           "number": 3,
-          "started_at": "2026-12-17T22:08:22Z",
+          "started_at": "2026-12-17T22:34:49Z",
           "completed_at": null
         },
         {
@@ -84,112 +184,12 @@
           "completed_at": null
         }
       ],
-      "check_run_url": "https://api.github.com/repos/eq19/syntax/check-runs/154712247193",
+      "check_run_url": "https://api.github.com/repos/eq19/syntax/check-runs/154728642443",
       "labels": [
         "macos-15-intel"
       ],
-      "runner_id": 1000055162,
-      "runner_name": "GitHub Actions 1000055162",
-      "runner_group_id": 0,
-      "runner_group_name": "GitHub Actions"
-    },
-    {
-      "id": 154712247816,
-      "run_id": 50169150906,
-      "workflow_name": "COmpendium of RElations: MEC30",
-      "head_branch": "v2",
-      "run_url": "https://api.github.com/repos/eq19/syntax/actions/runs/50169150906",
-      "run_attempt": 1,
-      "node_id": "CR_kwDOJwzdM88AAAAkBZGOCA",
-      "head_sha": "15586919a73250b228f94a94b9e07e720173ed98",
-      "url": "https://api.github.com/repos/eq19/syntax/actions/jobs/154712247816",
-      "html_url": "https://github.com/eq19/syntax/actions/runs/50169150906/job/154712247816",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-17T22:06:52Z",
-      "started_at": "2026-12-17T22:06:55Z",
-      "completed_at": "2026-12-17T22:07:39Z",
-      "name": "lexering (ubuntu-latest, 1)",
-      "steps": [
-        {
-          "name": "Set up job",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 1,
-          "started_at": "2026-12-17T22:06:56Z",
-          "completed_at": "2026-12-17T22:07:13Z"
-        },
-        {
-          "name": "📥 Checkout",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 2,
-          "started_at": "2026-12-17T22:07:13Z",
-          "completed_at": "2026-12-17T22:07:14Z"
-        },
-        {
-          "name": "⚙️ Build Maps",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 3,
-          "started_at": "2026-12-17T22:07:14Z",
-          "completed_at": "2026-12-17T22:07:37Z"
-        },
-        {
-          "name": "🪂 Feed Mapping",
-          "status": "completed",
-          "conclusion": "skipped",
-          "number": 4,
-          "started_at": "2026-12-17T22:07:37Z",
-          "completed_at": "2026-12-17T22:07:37Z"
-        },
-        {
-          "name": "🏃‍♂️ Lexering Runner",
-          "status": "completed",
-          "conclusion": "skipped",
-          "number": 5,
-          "started_at": "2026-12-17T22:07:37Z",
-          "completed_at": "2026-12-17T22:07:37Z"
-        },
-        {
-          "name": "📋 Generate Outputs",
-          "status": "completed",
-          "conclusion": "skipped",
-          "number": 6,
-          "started_at": "2026-12-17T22:07:37Z",
-          "completed_at": "2026-12-17T22:07:37Z"
-        },
-        {
-          "name": "Post ⚙️ Build Maps",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 11,
-          "started_at": "2026-12-17T22:07:37Z",
-          "completed_at": "2026-12-17T22:07:37Z"
-        },
-        {
-          "name": "Post 📥 Checkout",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 12,
-          "started_at": "2026-12-17T22:07:37Z",
-          "completed_at": "2026-12-17T22:07:38Z"
-        },
-        {
-          "name": "Complete job",
-          "status": "completed",
-          "conclusion": "success",
-          "number": 13,
-          "started_at": "2026-12-17T22:07:38Z",
-          "completed_at": "2026-12-17T22:07:38Z"
-        }
-      ],
-      "check_run_url": "https://api.github.com/repos/eq19/syntax/check-runs/154712247816",
-      "labels": [
-        "ubuntu-latest"
-      ],
-      "runner_id": 1000055161,
-      "runner_name": "GitHub Actions 1000055161",
+      "runner_id": 1000055168,
+      "runner_name": "GitHub Actions 1000055168",
       "runner_group_id": 0,
       "runner_group_name": "GitHub Actions"
     }
